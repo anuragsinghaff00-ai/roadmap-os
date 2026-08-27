@@ -1,0 +1,44 @@
+/* 1. Instant — state changes that should feel physical */
+.transition-instant-color {
+  transition: color 80ms ease, border-color 80ms ease;
+}
+
+.transition-instant-bg {
+  transition: background 80ms ease;
+}
+
+/* 2. Quick — reveals, expansions */
+.transition-quick-reveal {
+  transition: opacity 140ms ease, height 140ms ease;
+}
+
+/* 3. Cursor blink — the signature animation */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+.animate-blink {
+  animation: blink 1.2s step-end infinite;
+}
+
+/* 4. Progress fill — when marking a topic done */
+@keyframes fill-in {
+  from { width: 0; }
+  to   { width: var(--progress-width); }
+}
+
+.animate-fill {
+  animation: fill-in 300ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

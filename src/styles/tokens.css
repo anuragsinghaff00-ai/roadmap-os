@@ -1,0 +1,68 @@
+:root {
+  /* Default: Dark Theme */
+  --color-void: #080C10;
+  --color-surface: #0F1419;
+  --color-surface-2: #161D27;
+  --color-border: #1E2A35;
+  --color-border-2: #2A3A47;
+
+  --color-text-primary: #E8F0F8;
+  --color-text-secondary: #6A8499;
+  --color-text-muted: #3A4F61;
+
+  --color-accent: #00D4AA;
+  --color-accent-dim: #00D4AA1A;
+  --color-signal: #7C6AF7;
+  --color-signal-dim: #7C6AF71A;
+  --color-danger: #F0544F;
+  --color-warn: #E8A838;
+
+  /* Resource type badges */
+  --color-yt: #FF3B3B;
+  --color-cs: #0A84FF;
+  --color-bbg: #FF6B35;
+  --color-gcp: #4285F4;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Border radius */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+}
+
+[data-theme='light'] {
+  --color-void: #F7F8FA;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F0F2F5;
+  --color-border: #E2E6EA;
+  --color-border-2: #CDD3DA;
+  
+  --color-text-primary: #0D1117;
+  --color-text-secondary: #5A6A7A;
+  --color-text-muted: #9AAAB8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-void);
+  color: var(--color-text-primary);
+  font-family: 'Geist', 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
