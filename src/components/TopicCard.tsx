@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import type { Topic, TopicStatus } from '../types';
 import { ResourcePill } from './ResourcePill';
 import { GapBadge } from './GapBadge';

@@ -78,7 +78,7 @@ const Sidebar = () => {
       >
         <Search size={14} />
         <span>Quick Search...</span>
-        <kbd className="sidebar-search-kbd">?K</kbd>
+        <kbd className="sidebar-search-kbd">Ctrl+K</kbd>
       </button>
 
       {/* Navigation Links */}
@@ -126,7 +126,7 @@ const Header = () => {
       <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
         <span className="font-mono text-base">RoadmapOS</span>
         <span style={{ color: 'var(--color-border-2)' }}>/</span>
-        <span className="text-sm" style={{ color: 'var(--color-text-secondary)', fontFamily: 'Geist' }}>Ultimate Backend Roadmap — 10/10</span>
+        <span className="text-sm" style={{ color: 'var(--color-text-secondary)', fontFamily: 'Geist' }}>Ultimate Backend Roadmap - 10/10</span>
       </div>
     </header>
   );

@@ -6,18 +6,11 @@ interface ResourcePillProps {
   label: string;
   url: string;
   isWatched?: boolean;
-  onToggleWatch?: (e: React.MouseEvent) => void;
 }
 
-export const ResourcePill: React.FC<ResourcePillProps> = ({ type, label, url, isWatched, onToggleWatch }) => {
+export const ResourcePill: React.FC<ResourcePillProps> = ({ type, label, url, isWatched }) => {
   const typeClass = `pill-${type.toLowerCase()}`;
   
-  const handleClick = (e: React.MouseEvent) => {
-    // If the click is on the pill, open the URL.
-    // If there's an internal toggle action, we might need to handle it separately,
-    // but the spec says "Click target: entire pill -> opens in new tab".
-  };
-
   return (
     <a 
       href={url} 

@@ -1,12 +1,12 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { AppState, TopicStatus, UserProfile, PhaseTimerState } from '../types';
+import type { AppState, TopicStatus, UserProfile } from '../types';
 
 const DEFAULT_ALLOCATED_MINUTES = 120; // 2 hours default per phase
 
 export const useStore = create<AppState>()(
   persist(
-    (set, get) => ({
+    (set) => ({
       profile: {
         name: 'Developer',
         role: 'Backend Engineer @ FAANG',

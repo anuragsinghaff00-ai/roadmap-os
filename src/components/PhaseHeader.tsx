@@ -23,9 +23,9 @@ export const PhaseHeader: React.FC<PhaseHeaderProps> = ({
         <span className="prompt-symbol"> $ </span>
         <span className="phase-title">{title}</span>
         {isComplete ? (
-          <span className="cursor" style={{ animation: 'none', marginLeft: '6px' }}>?</span>
+          <span className="cursor" style={{ animation: 'none', marginLeft: '6px' }}>✓</span>
         ) : (
-          <span className="cursor">�</span>
+          <span className="cursor">█</span>
         )}
       </div>
 
